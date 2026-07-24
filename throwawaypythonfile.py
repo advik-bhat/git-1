@@ -18,7 +18,7 @@ def get_order_summary(item_name, final_price):
 def main():
     """
     The main coordinator function to execute the program logic.
-    Motu aur Patlu kidnap ho chuke hai!
+    
     """
     # 1. Define sample data
     item = "Wireless Headphones"
